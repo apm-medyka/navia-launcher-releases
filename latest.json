@@ -1,8 +1,8 @@
 {
-    "versionCode":  109,
-    "versionName":  "1.15.14",
-    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.15.14.apk",
-    "sizeBytes":  76903468,
-    "sha256":  "f1eea4d91f5adec5113a0d5a2e8c90b67db6670b8b7e06466f89a1f4a28ffc46",
-    "releaseNotes":  "Radio internetowe wznawia sie po wlaczeniu zaplonu (po uspieniu radia), nie tylko po pelnym starcie. Czeka na siec do 30 s. Przelacznik wylaczony lub radio zatrzymane recznie - bez zmian."
+    "versionCode":  110,
+    "versionName":  "1.15.15",
+    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.15.15.apk",
+    "sizeBytes":  76919852,
+    "sha256":  "068ca32ff9749ea146a74bf79fae3a16ae9e8e88be575ca97152c8d3fcfafc1d",
+    "releaseNotes":  "Logi z auta zawieraja dane z OBD: kody usterek (dtc_read, dtc_new, dtc_gone), migawki parametrow silnika i napiecia co 60 s oraz przy starcie (live_snapshot), ostrzezenia z auta i z OBD (vehicle_warning). Kazde laczenie z OBD konczy sie zapisanym wynikiem, a logi sa wysylane od razu po wylaczeniu zaplonu. Poprawka: automatyczny test adaptera nie koliduje juz z Carista (przerywa sie i zglasza przerwane zamiast brak auta). Tylko odczyt, bez zapisu do auta."
 }
