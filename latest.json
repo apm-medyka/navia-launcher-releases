@@ -1,8 +1,8 @@
 {
-    "versionCode":  114,
-    "versionName":  "1.16.1",
-    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.16.1.apk",
-    "sizeBytes":  77034536,
-    "sha256":  "fa9bf0dcef62defaa0912ac44a29616dbd18a7a28424933584402c91f27935bf",
-    "releaseNotes":  "Poprawka Kontroli po starcie: brak falszywych alarmow. Gdy silnik zgasnie w czasie kontroli (albo adapter nie czyta obrotow), Navia nie ocenia ladowania ani biegu jalowego i nic nie mowi - tylko zapisuje to w logu. Napiecie spoczynkowe akumulatora tylko sprzed rozruchu (nie po ponownym polaczeniu adaptera przy pracujacym silniku); zbyt wysokie przy niezlapanym rozruchu jest odrzucane - zamiast falszywych 100% stan akumulatora nieznany. Obroty biegu jalowego oceniane tylko na postoju (0 km/h, bez gazu); w ruchu: brak pomiaru. Tylko odczyt, bez zadnych zapisow do auta."
+    "versionCode":  115,
+    "versionName":  "1.17.0",
+    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.17.0.apk",
+    "sizeBytes":  77067308,
+    "sha256":  "d22c36e10620239462e84d235a17788ec5b3482e5a47e567f70d9eef2b292250",
+    "releaseNotes":  "Nowość: ocena drenażu akumulatora na postoju (tylko odczyt, z napięcia z adaptera). Po zgaszeniu silnika radio zapisuje napięcie po ustabilizowaniu (5+ min), czas, temperaturę i długość jazdy; przy następnym włączeniu zapłonu, przed rozruchem, liczy spadek napięcia, spadek na godzinę i ocenę (OK / podejrzany / drenaż) z poprawką na ładunek powierzchniowy i zimno. Na karcie AKUMULATOR linia np. \u0027Postój 14 h: −0,08 V (OK)\u0027 i wykres ostatnich 14 postojów. W kontroli po starcie podejrzany lub drenaż = uwaga (mówione raz dziennie), reszta tylko na ekranie. Log kind=obd parking_drain."
 }
