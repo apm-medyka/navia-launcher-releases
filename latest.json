@@ -1,8 +1,8 @@
 {
-    "versionCode":  110,
-    "versionName":  "1.15.15",
-    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.15.15.apk",
-    "sizeBytes":  76919852,
-    "sha256":  "068ca32ff9749ea146a74bf79fae3a16ae9e8e88be575ca97152c8d3fcfafc1d",
-    "releaseNotes":  "Logi z auta zawieraja dane z OBD: kody usterek (dtc_read, dtc_new, dtc_gone), migawki parametrow silnika i napiecia co 60 s oraz przy starcie (live_snapshot), ostrzezenia z auta i z OBD (vehicle_warning). Kazde laczenie z OBD konczy sie zapisanym wynikiem, a logi sa wysylane od razu po wylaczeniu zaplonu. Poprawka: automatyczny test adaptera nie koliduje juz z Carista (przerywa sie i zglasza przerwane zamiast brak auta). Tylko odczyt, bez zapisu do auta."
+    "versionCode":  111,
+    "versionName":  "1.15.16",
+    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.15.16.apk",
+    "sizeBytes":  76936236,
+    "sha256":  "e6ce7bb2201d862dd693a45fa5d5e027b147d007349197b92f706df11bea049a",
+    "releaseNotes":  "Logi z auta obejmuja skrzynie DSG (tylko odczyt): co 60 s migawka ze sterownika skrzyni (kontrolka, liczba kodow, dostepne parametry, napiecie, obroty, predkosc, km/h na 1000 obr), kody usterek skrzyni (dsg_dtc_read, dsg_dtc_new, dsg_dtc_gone) z napieciem z tej samej chwili. Gdy sterownik skrzyni nie odpowiada, wpis dsg_unavailable i dluga przerwa bez ponawiania. Ustepuje Cariscie. Bez zadnych zapisow do auta."
 }
