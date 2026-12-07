@@ -1,8 +1,8 @@
 {
-    "versionCode":  113,
-    "versionName":  "1.16.0",
-    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.16.0.apk",
-    "sizeBytes":  77034540,
-    "sha256":  "08a727f9f06192850843c036e3e07180f2028baeea901dbd0cb3583bee284d25",
-    "releaseNotes":  "Nowe: wskaznik akumulatora i Kontrola po starcie. Na ekranie OBD okragly wskaznik z podzialka 0/25/50/75/100%: stan naladowania szacowany z napiecia spoczynkowego (po przekreceniu kluczyka, przed rozruchem; najpewniejszy po 2 h postoju), najnizsze napiecie przy rozruchu (slaby rozruch ponizej 9,5 V na cieplym / 9,0 V na zimnym) i napiecie ladowania w czasie jazdy (13,5-14,7 V OK). Maly wskaznik tez na kafelku OBD na ekranie glownym. Ok. 25 s po uruchomieniu silnika Navia sprawdza wszystko, co czyta z OBD (akumulator, rozruch, ladowanie, bledy silnika i skrzyni DSG, temperatury, obroty biegu jalowego, komunikaty auta, polaczenie adaptera) i mowi jedno krotkie zdanie: wszystko w porzadku albo co jest nie tak (uwaga / pilne). Pelny wynik na karcie na ekranie OBD, raport glosowy do wylaczenia w Ustawienia \u003e Pojazd \u003e OBD. Tylko odczyt, bez zadnych zapisow do auta."
+    "versionCode":  114,
+    "versionName":  "1.16.1",
+    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.16.1.apk",
+    "sizeBytes":  77034536,
+    "sha256":  "fa9bf0dcef62defaa0912ac44a29616dbd18a7a28424933584402c91f27935bf",
+    "releaseNotes":  "Poprawka Kontroli po starcie: brak falszywych alarmow. Gdy silnik zgasnie w czasie kontroli (albo adapter nie czyta obrotow), Navia nie ocenia ladowania ani biegu jalowego i nic nie mowi - tylko zapisuje to w logu. Napiecie spoczynkowe akumulatora tylko sprzed rozruchu (nie po ponownym polaczeniu adaptera przy pracujacym silniku); zbyt wysokie przy niezlapanym rozruchu jest odrzucane - zamiast falszywych 100% stan akumulatora nieznany. Obroty biegu jalowego oceniane tylko na postoju (0 km/h, bez gazu); w ruchu: brak pomiaru. Tylko odczyt, bez zadnych zapisow do auta."
 }
