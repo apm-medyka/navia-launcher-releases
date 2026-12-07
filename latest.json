@@ -1,8 +1,8 @@
 {
-    "versionCode":  116,
-    "versionName":  "1.17.1",
-    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.17.1.apk",
-    "sizeBytes":  77067304,
-    "sha256":  "2aa20e8668487897ce0ddd3df9e75aa83315ed676358a5453175bba34c494031",
-    "releaseNotes":  "Poprawka: napięcie ładowania (np. 13,3 V, gdy adapter połączył się już po odpaleniu) nie jest już brane za naładowanie akumulatora ani mówione jako 100%. Gdy nie ma pomiaru spoczynkowego przed rozruchem, Navia użyje napięcia po zgaszeniu z oceny postoju, a jeśli go nie ma — pokaże brak pomiaru i nie poda procentów głosem."
+    "versionCode":  117,
+    "versionName":  "1.17.2",
+    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.17.2.apk",
+    "sizeBytes":  77067308,
+    "sha256":  "f3a22245906903559f3468141e426dd67964681d14e8bda72f4f23aed0a07acf",
+    "releaseNotes":  "Poprawka: kontrola po starcie i ocena postoju uruchamiają się przy każdym nowym odpaleniu silnika, także gdy radio tylko się budzi i proces aplikacji nie restartuje. W 1.17.0 po zgaszeniu silnika i zerwaniu połączenia OBD kolejny start mógł nie dostać raportu. Zawiera też poprawkę naładowania akumulatora z 1.17.1."
 }
