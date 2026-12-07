@@ -1,8 +1,8 @@
 {
-    "versionCode":  112,
-    "versionName":  "1.15.17",
-    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.15.17.apk",
-    "sizeBytes":  76936236,
-    "sha256":  "2ec576b4d6d5b9a5494900a5f87204139220d371389e61b8e4c1713bd1503bf8",
-    "releaseNotes":  "Naprawa logow skrzyni DSG: odczyt kodow skrzyni nie rozlacza juz adaptera co 20-30 s (migawka dsg_snapshot znow sie pojawia), test KWP skrzyni robiony tylko raz na uruchomienie aplikacji. Automatyczny test adaptera nie zglasza juz falszywego braku auta, gdy chwile wczesniej dane OBD na zywo dzialaly (wynik niejednoznaczny, najpierw reset adaptera). Tylko odczyt, bez zadnych zapisow do auta."
+    "versionCode":  113,
+    "versionName":  "1.16.0",
+    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.16.0.apk",
+    "sizeBytes":  77034540,
+    "sha256":  "08a727f9f06192850843c036e3e07180f2028baeea901dbd0cb3583bee284d25",
+    "releaseNotes":  "Nowe: wskaznik akumulatora i Kontrola po starcie. Na ekranie OBD okragly wskaznik z podzialka 0/25/50/75/100%: stan naladowania szacowany z napiecia spoczynkowego (po przekreceniu kluczyka, przed rozruchem; najpewniejszy po 2 h postoju), najnizsze napiecie przy rozruchu (slaby rozruch ponizej 9,5 V na cieplym / 9,0 V na zimnym) i napiecie ladowania w czasie jazdy (13,5-14,7 V OK). Maly wskaznik tez na kafelku OBD na ekranie glownym. Ok. 25 s po uruchomieniu silnika Navia sprawdza wszystko, co czyta z OBD (akumulator, rozruch, ladowanie, bledy silnika i skrzyni DSG, temperatury, obroty biegu jalowego, komunikaty auta, polaczenie adaptera) i mowi jedno krotkie zdanie: wszystko w porzadku albo co jest nie tak (uwaga / pilne). Pelny wynik na karcie na ekranie OBD, raport glosowy do wylaczenia w Ustawienia \u003e Pojazd \u003e OBD. Tylko odczyt, bez zadnych zapisow do auta."
 }
