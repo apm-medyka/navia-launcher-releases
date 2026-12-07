@@ -1,8 +1,8 @@
 {
-    "versionCode":  115,
-    "versionName":  "1.17.0",
-    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.17.0.apk",
-    "sizeBytes":  77067308,
-    "sha256":  "d22c36e10620239462e84d235a17788ec5b3482e5a47e567f70d9eef2b292250",
-    "releaseNotes":  "Nowość: ocena drenażu akumulatora na postoju (tylko odczyt, z napięcia z adaptera). Po zgaszeniu silnika radio zapisuje napięcie po ustabilizowaniu (5+ min), czas, temperaturę i długość jazdy; przy następnym włączeniu zapłonu, przed rozruchem, liczy spadek napięcia, spadek na godzinę i ocenę (OK / podejrzany / drenaż) z poprawką na ładunek powierzchniowy i zimno. Na karcie AKUMULATOR linia np. \u0027Postój 14 h: −0,08 V (OK)\u0027 i wykres ostatnich 14 postojów. W kontroli po starcie podejrzany lub drenaż = uwaga (mówione raz dziennie), reszta tylko na ekranie. Log kind=obd parking_drain."
+    "versionCode":  116,
+    "versionName":  "1.17.1",
+    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.17.1.apk",
+    "sizeBytes":  77067304,
+    "sha256":  "2aa20e8668487897ce0ddd3df9e75aa83315ed676358a5453175bba34c494031",
+    "releaseNotes":  "Poprawka: napięcie ładowania (np. 13,3 V, gdy adapter połączył się już po odpaleniu) nie jest już brane za naładowanie akumulatora ani mówione jako 100%. Gdy nie ma pomiaru spoczynkowego przed rozruchem, Navia użyje napięcia po zgaszeniu z oceny postoju, a jeśli go nie ma — pokaże brak pomiaru i nie poda procentów głosem."
 }
