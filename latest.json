@@ -1,8 +1,8 @@
 {
-    "versionCode":  111,
-    "versionName":  "1.15.16",
-    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.15.16.apk",
+    "versionCode":  112,
+    "versionName":  "1.15.17",
+    "url":  "https://github.com/apm-medyka/navia-launcher-releases/releases/latest/download/navia-launcher-1.15.17.apk",
     "sizeBytes":  76936236,
-    "sha256":  "e6ce7bb2201d862dd693a45fa5d5e027b147d007349197b92f706df11bea049a",
-    "releaseNotes":  "Logi z auta obejmuja skrzynie DSG (tylko odczyt): co 60 s migawka ze sterownika skrzyni (kontrolka, liczba kodow, dostepne parametry, napiecie, obroty, predkosc, km/h na 1000 obr), kody usterek skrzyni (dsg_dtc_read, dsg_dtc_new, dsg_dtc_gone) z napieciem z tej samej chwili. Gdy sterownik skrzyni nie odpowiada, wpis dsg_unavailable i dluga przerwa bez ponawiania. Ustepuje Cariscie. Bez zadnych zapisow do auta."
+    "sha256":  "2ec576b4d6d5b9a5494900a5f87204139220d371389e61b8e4c1713bd1503bf8",
+    "releaseNotes":  "Naprawa logow skrzyni DSG: odczyt kodow skrzyni nie rozlacza juz adaptera co 20-30 s (migawka dsg_snapshot znow sie pojawia), test KWP skrzyni robiony tylko raz na uruchomienie aplikacji. Automatyczny test adaptera nie zglasza juz falszywego braku auta, gdy chwile wczesniej dane OBD na zywo dzialaly (wynik niejednoznaczny, najpierw reset adaptera). Tylko odczyt, bez zadnych zapisow do auta."
 }
